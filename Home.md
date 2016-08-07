@@ -3,7 +3,8 @@ wiki#tablas
 
 ## Contenido
 
-* [Base de Datos](wiki#tablas)
+* [Base de Datos](#base-de-datos)  
+
 ## Base de Datos
 
 ### Tablas
