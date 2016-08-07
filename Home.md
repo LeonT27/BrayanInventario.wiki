@@ -5,6 +5,6 @@
 ### Tablas
 
 * [Articulos](https://github.com/LeonT27/BrayanInventario/wiki/Articulos)
-* [Tipos de Inventario](https://github.com/)
+* [Tipos de Inventario](https://github.com/LeonT27/BrayanInventario/wiki/Tipo-de-Inventario)
 * [Almacenes](https://github.com/)
 * [Transaciones](https://github.com/)
