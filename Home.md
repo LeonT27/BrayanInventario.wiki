@@ -8,4 +8,4 @@
 * [Tipos de Inventario](https://github.com/LeonT27/BrayanInventario/wiki/Tipo-de-Inventario)
 * [Almacenes](https://github.com/)
 * [Transaciones](https://github.com/)
-* [Login](https://github.com/)
+* [Login](https://github.com/LeonT27/BrayanInventario/wiki/Login)
