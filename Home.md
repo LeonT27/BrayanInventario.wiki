@@ -1,5 +1,9 @@
 # Welcome to the BrayanInventario wiki!
+wiki#tablas
 
+## Contenido
+
+* [Base de Datos](wiki#tablas)
 ## Base de Datos
 
 ### Tablas
