@@ -35,3 +35,49 @@ END
 
 GO
 ```
+
+### Delete
+
+```
+Create Procedure [dbo].[Elimar_TipoInventario]
+@ID int
+AS
+BEGIN
+	delete from Tipos_Inventarios  where ID_TipoInventario = @ID
+END
+GO
+```
+
+### Insert
+
+```
+Create Procedure [dbo].[Insert_TipoInventario]
+@Descripcion varchar(50),
+@Cuenta_Contable varchar(50),
+@Estado bit
+AS
+Begin
+	insert into Tipos_Inventarios values (@Descripcion,@Cuenta_Contable,@Estado)
+END
+
+
+GO
+```
+
+### Update
+
+```
+Create Procedure [dbo].[Modificar_TipoInventario]
+@ID int,
+@Descripcion varchar(50),
+@Cuenta_Contable varchar(50),
+@Estado bit
+AS
+BEGIN
+	update Tipos_Inventarios set Descripcion = @Descripcion, Cuenta_Contable = @Cuenta_Contable,
+	Estado=@Estado
+	where ID_TipoInventario = @ID
+END
+
+GO
+```
